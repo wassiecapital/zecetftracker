@@ -1,7 +1,7 @@
 {
  "asset": "ZEC",
  "asset_name": "Zcash",
- "updated_utc": "2026-12-11T11:47:27+00:00",
+ "updated_utc": "2026-12-12T03:44:38+00:00",
  "method": "flow = change in shares outstanding x NAV, per fund, per trading day, from the ETF's first trade date; NAV and shares come from the issuer's own daily workbook and are split-restated",
  "funds": [
   {
@@ -44,14 +44,14 @@
  ],
  "coins_held": {
   "ZCSH": {
-   "zec_per_share": 0.02653008,
-   "as_of": "2026-12-10"
+   "zec_per_share": 0.02652826,
+   "as_of": "2026-12-11"
   }
  },
  "coins_total": {
-  "amount": 574585.8196,
+  "amount": 569771.3155,
   "unit": "ZEC",
-  "as_of": "2026-12-10"
+  "as_of": "2026-12-11"
  },
  "splits": {
   "ZCSH": {
@@ -2324,6 +2324,23 @@
    "flow": -802800.0,
    "net_assets": 434616692.74,
    "cum_flow": 231762400.0
+  },
+  {
+   "date": "2026-12-11",
+   "by_fund": {
+    "ZCSH": {
+     "date": "2026-12-11",
+     "shares": 21477900.0,
+     "nav": 18.65,
+     "market_price": 18.55,
+     "net_assets": 400543560.84,
+     "nav_change_pct": -0.0708,
+     "flow": -3357000.0
+    }
+   },
+   "flow": -3357000.0,
+   "net_assets": 400543560.84,
+   "cum_flow": 228405400.0
   }
  ],
  "listing_watch": [
